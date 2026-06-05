@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAR Invitation — Pilih Desain Undangan Digital</title>
+  <meta name="description" content="Pilih desain undangan digital, lihat simulasi preview, lalu lanjut checkout ke developer." />
+  <meta name="theme-color" content="#F7EFE7" />
+  <meta property="og:title" content="KAR Invitation — Katalog Undangan Digital" />
+  <meta property="og:description" content="Katalog desain undangan digital dengan preview, pilihan mood, RSVP, Maps, dan direct checkout." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script>
+    tailwind.config={theme:{extend:{fontFamily:{display:['Great Vibes','cursive'],heading:['Cormorant Garamond','serif'],body:['Inter','sans-serif']},colors:{cream:'#F7EFE7',paper:'#FFFDF9',ink:'#3B2B28',muted:'#7C6862',rose:'#B98580',wine:'#6C3537',sand:'#D9BE96',sage:'#8C9475',clay:'#B77B61'}}}}
+  </script>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,sans-serif;background:#f7efe7;color:#3b2b28;overflow-x:hidden}::selection{background:#ead8cf;color:#6c3537}
+    .page-bg{min-height:100vh;background:radial-gradient(circle at 10% 10%,rgba(255,253,249,.9),transparent 30%),radial-gradient(circle at 90% 12%,rgba(217,190,150,.24),transparent 30%),radial-gradient(circle at 80% 90%,rgba(185,133,128,.16),transparent 38%),linear-gradient(135deg,#f7efe7 0%,#fbf4ed 48%,#f2e5da 100%)}
+    .page-bg:before{content:'';position:fixed;inset:0;background-image:radial-gradient(rgba(108,53,55,.08) 1px,transparent 1px);background-size:30px 30px;mask-image:linear-gradient(180deg,rgba(0,0,0,.32),transparent 72%);pointer-events:none;z-index:0}.page-bg>*{position:relative;z-index:1}
+    .nav{background:rgba(247,239,231,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(108,53,55,.09)}.label{letter-spacing:.18em;text-transform:uppercase;color:#b98580;font-weight:800;font-size:.72rem}.title{font-family:Cormorant Garamond,serif;color:#6c3537;line-height:.96}.text-soft{color:#7c6862}.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:#6c3537;color:white;border-radius:999px;padding:.9rem 1.18rem;font-weight:800;box-shadow:0 18px 44px rgba(108,53,55,.18);transition:.24s}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 24px 58px rgba(108,53,55,.24)}.btn-soft{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:rgba(255,253,249,.78);border:1px solid rgba(108,53,55,.12);color:#6c3537;border-radius:999px;padding:.9rem 1.18rem;font-weight:800;transition:.24s}.btn-soft:hover{transform:translateY(-2px);background:#fffdf9}
+    .glass{background:rgba(255,253,249,.68);border:1px solid rgba(108,53,55,.10);border-radius:2rem;box-shadow:0 22px 70px rgba(65,40,34,.08);backdrop-filter:blur(16px)}.fade{opacity:0;transform:translateY(20px);transition:.65s}.fade.visible{opacity:1;transform:translateY(0)}
+    .hero-card{border-radius:2.2rem;background:linear-gradient(145deg,rgba(255,253,249,.72),rgba(242,229,218,.72));border:1px solid rgba(108,53,55,.11);padding:.72rem;box-shadow:0 30px 95px rgba(67,40,34,.16)}.hero-screen{border-radius:1.65rem;overflow:hidden;min-height:560px;background:linear-gradient(180deg,rgba(255,247,240,.32),rgba(70,45,40,.58)),url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=70') center/cover;display:grid;align-items:end}.pill{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(108,53,55,.11);background:rgba(255,253,249,.66);border-radius:999px;padding:.6rem .85rem;color:#6c3537;font-weight:800;font-size:.82rem}.mini{min-height:270px;border-radius:1.55rem;overflow:hidden;position:relative;border:1px solid rgba(108,53,55,.10);box-shadow:0 20px 58px rgba(65,40,34,.08);transition:.25s}.mini:hover{transform:translateY(-4px)}.mini:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,30,28,.06),rgba(45,30,28,.62))}.mini>div{position:absolute;left:20px;right:20px;bottom:20px;color:white}.price-card{transition:.25s}.price-card:hover{transform:translateY(-5px)}
+    @media(max-width:767px){.hero-screen{min-height:430px}.glass{border-radius:1.35rem}.hero-card{border-radius:1.45rem}.hero-screen{border-radius:1.1rem}.btn-primary,.btn-soft{width:100%}.mini{min-height:220px}.mobile-tight{letter-spacing:.12em}.nav-link{padding:.7rem 0}}
+  </style>
+</head>
+<body class="page-bg">
+  <nav class="fixed top-0 left-0 right-0 z-50 nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3" aria-label="KAR Invitation Home"><div class="w-11 h-11 rounded-full bg-wine text-white grid place-items-center text-lg">♥</div><div><div class="font-heading text-2xl font-bold text-wine leading-none">KAR Invitation</div><div class="text-[11px] tracking-[.22em] uppercase text-rose font-bold">Digital Catalog</div></div></a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-bold text-ink/70"><a href="#home" class="hover:text-wine">Home</a><a href="catalog.html" class="hover:text-wine">Catalog</a><a href="#features" class="hover:text-wine">Features</a><a href="#price" class="hover:text-wine">Price</a></div>
+      <a href="https://karlabs-dev.netlify.app" target="_blank" rel="noopener" class="hidden md:inline-flex btn-primary py-3 px-5">Checkout</a>
+      <button id="mobileBtn" class="md:hidden p-2 text-wine" aria-label="Buka menu"><i data-lucide="menu" class="w-7 h-7"></i></button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-5 border-t border-wine/10 bg-cream/95 backdrop-blur-xl"><div class="grid gap-1 font-bold text-ink/80"><a class="nav-link" href="#home">Home</a><a class="nav-link" href="catalog.html">Catalog</a><a class="nav-link" href="#features">Features</a><a class="nav-link" href="#price">Price</a><a href="https://karlabs-dev.netlify.app" target="_blank" class="btn-primary mt-3">Checkout</a></div></div>
+  </nav>
+
+  <main id="home">
+    <section class="pt-32 pb-16 md:pt-36 md:pb-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.02fr_.98fr] gap-10 lg:gap-14 items-center">
+        <div class="fade">
+          <p class="label mobile-tight mb-5">Undangan digital yang bisa dicoba dulu</p>
+          <h1 class="title text-5xl sm:text-6xl lg:text-8xl font-bold mb-7">Pilih desain yang paling cocok dengan cerita acaramu.</h1>
+          <p class="text-soft text-lg md:text-xl leading-relaxed max-w-2xl mb-8">Di sini client bisa melihat beberapa arah desain, mencoba palet warna sederhana, membuka simulasi halaman penuh, lalu lanjut checkout saat sudah menemukan style yang paling pas.</p>
+          <div class="flex flex-col sm:flex-row gap-3 mb-8"><a href="catalog.html" class="btn-primary">Lihat Katalog Desain <i data-lucide="arrow-right" class="w-5 h-5"></i></a><a href="#price" class="btn-soft">Cek Paket Harga</a></div>
+          <div class="flex flex-wrap gap-2"><span class="pill">🌸 Wedding</span><span class="pill">🥂 Luxury</span><span class="pill">🌿 Garden</span><span class="pill">🎂 Birthday</span><span class="pill">🏢 Event</span><span class="pill">🌙 Private</span></div>
+        </div>
+        <div class="fade">
+          <div class="hero-card">
+            <div class="hero-screen">
+              <div class="p-6 sm:p-9 text-white text-center">
+                <p class="tracking-[.22em] uppercase text-xs font-black mb-3 text-white/80">Full Page Preview</p>
+                <h2 class="font-heading text-5xl sm:text-6xl leading-none mb-4">Editorial Luxe</h2>
+                <p class="text-white/82 leading-relaxed max-w-md mx-auto mb-6">Preview dibuat seperti website asli, supaya pilihan desain tidak cuma dibayangkan dari thumbnail.</p>
+                <a href="catalog.html" class="inline-flex bg-white text-wine rounded-full px-5 py-3 font-black">Coba Preview</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="py-16 md:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-11 fade"><p class="label mb-4">Bukan cuma beda warna</p><h2 class="title text-4xl md:text-6xl font-bold mb-5">Setiap template punya rasa yang berbeda.</h2><p class="text-soft leading-relaxed">Ada yang floral dan romantis, ada yang editorial, ada yang clean untuk corporate event. Client tinggal geser, lihat preview, lalu pilih mood yang paling mendekati acara mereka.</p></div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <a href="catalog.html" class="mini fade" style="background:url('https://images.unsplash.com/photo-1525258946800-98cfd641d0de?auto=format&fit=crop&w=900&q=70') center/cover"><div><p class="label text-white/80">Wedding</p><h3 class="font-heading text-4xl font-bold">Floral Story</h3><p class="text-white/78 mt-2">Lembut, penuh detail bunga, cocok untuk wedding intimate.</p></div></a>
+          <a href="catalog.html" class="mini fade" style="background:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=70') center/cover"><div><p class="label text-white/80">Luxury</p><h3 class="font-heading text-4xl font-bold">Editorial Luxe</h3><p class="text-white/78 mt-2">Tampil clean dan premium seperti halaman majalah.</p></div></a>
+          <a href="catalog.html" class="mini fade" style="background:url('https://images.unsplash.com/photo-1460364157752-926555421a7e?auto=format&fit=crop&w=900&q=70') center/cover"><div><p class="label text-white/80">Garden</p><h3 class="font-heading text-4xl font-bold">Garden Vows</h3><p class="text-white/78 mt-2">Natural, tenang, dan cocok untuk outdoor ceremony.</p></div></a>
+        </div>
+        <div class="text-center mt-10 fade"><a href="catalog.html" class="btn-primary">Buka Semua Template</a></div>
+      </div>
+    </section>
+
+    <section id="features" class="py-16 md:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-[.85fr_1.15fr] gap-8 items-start">
+          <div class="fade"><p class="label mb-4">Yang didapat client</p><h2 class="title text-4xl md:text-6xl font-bold mb-5">Simple untuk dipilih, rapi saat dibagikan.</h2><p class="text-soft leading-relaxed">Fitur dibuat seperlunya dulu: cukup lengkap untuk dipakai, tapi tetap ringan saat dibuka dari handphone tamu.</p></div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="glass p-6 fade"><i data-lucide="palette" class="w-7 h-7 text-rose mb-4"></i><h3 class="font-heading text-2xl font-bold text-wine mb-2">Pilihan mood desain</h3><p class="text-soft leading-relaxed">Client bisa pilih style floral, luxury, playful, corporate, atau cinematic.</p></div>
+            <div class="glass p-6 fade"><i data-lucide="smartphone" class="w-7 h-7 text-rose mb-4"></i><h3 class="font-heading text-2xl font-bold text-wine mb-2">Nyaman di mobile</h3><p class="text-soft leading-relaxed">Layout preview dibuat responsif karena mayoritas tamu akan membuka undangan dari HP.</p></div>
+            <div class="glass p-6 fade"><i data-lucide="map-pin" class="w-7 h-7 text-rose mb-4"></i><h3 class="font-heading text-2xl font-bold text-wine mb-2">Maps & RSVP</h3><p class="text-soft leading-relaxed">Bisa menampilkan lokasi acara, tombol rute, dan form konfirmasi kehadiran.</p></div>
+            <div class="glass p-6 fade"><i data-lucide="send" class="w-7 h-7 text-rose mb-4"></i><h3 class="font-heading text-2xl font-bold text-wine mb-2">Langsung checkout</h3><p class="text-soft leading-relaxed">Setelah cocok dengan desain, client langsung diarahkan ke developer untuk order.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="price" class="py-16 md:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-11 fade"><p class="label mb-4">Harga launching</p><h2 class="title text-4xl md:text-6xl font-bold mb-5">Mulai ringan dulu, supaya gampang coba.</h2><p class="text-soft leading-relaxed">Harga dibuat lebih ramah untuk awal portfolio, tapi tetap cukup rapi untuk dipakai sebagai undangan digital serius.</p></div>
+        <div class="grid md:grid-cols-3 gap-5">
+          <div class="glass p-7 price-card fade"><p class="label mb-3">Starter</p><h3 class="font-heading text-3xl font-bold text-wine mb-2">Basic Invite</h3><p class="text-soft mb-6">Untuk undangan sederhana yang butuh tampil cepat dan tetap enak dilihat.</p><div class="text-4xl font-black text-ink mb-1">Rp49.000</div><p class="text-sm text-soft mb-6">Launching price</p><a href="https://karlabs-dev.netlify.app" target="_blank" class="btn-soft w-full">Pilih Paket Ini</a></div>
+          <div class="glass p-7 price-card fade ring-1 ring-rose/25 bg-paper/78"><p class="label mb-3">Most picked</p><h3 class="font-heading text-3xl font-bold text-wine mb-2">Romantic RSVP</h3><p class="text-soft mb-6">Untuk wedding atau event yang butuh RSVP, Maps, countdown, dan pilihan palet.</p><div class="text-4xl font-black text-ink mb-1">Rp129.000</div><p class="text-sm text-soft mb-6">Launching price</p><a href="https://karlabs-dev.netlify.app" target="_blank" class="btn-primary w-full">Checkout Paket</a></div>
+          <div class="glass p-7 price-card fade"><p class="label mb-3">Custom</p><h3 class="font-heading text-3xl font-bold text-wine mb-2">Private Custom</h3><p class="text-soft mb-6">Untuk acara private, corporate, atau desain yang butuh arah visual lebih spesifik.</p><div class="text-4xl font-black text-ink mb-1">Rp249.000</div><p class="text-sm text-soft mb-6">Launching price</p><a href="https://karlabs-dev.netlify.app" target="_blank" class="btn-soft w-full">Diskusi Custom</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-10 border-t border-wine/10 text-center text-sm text-soft"><p>© 2026 KAR Invitation. Pilih desain, preview dulu, lalu checkout saat sudah cocok.</p></footer>
+
+  <script>
+    lucide.createIcons();
+    const mobileBtn=document.getElementById('mobileBtn'); const mobileMenu=document.getElementById('mobileMenu');
+    mobileBtn?.addEventListener('click',()=>mobileMenu.classList.toggle('hidden'));
+    mobileMenu?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.add('hidden')));
+    const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.14});
+    document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>
